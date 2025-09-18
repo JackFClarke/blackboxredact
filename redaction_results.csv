@@ -1,0 +1,11 @@
+filename,has_redaction
+redacted_1.tif,True
+redacted_2.tif,True
+redacted_3.tif,True
+redacted_4.tif,True
+redacted_5.tif,True
+sentences_1.tif,False
+sentences_2.tif,False
+sentences_3.tif,False
+sentences_4.tif,False
+sentences_5.tif,False
